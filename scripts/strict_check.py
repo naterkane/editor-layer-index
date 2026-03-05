@@ -5,6 +5,8 @@ usage: strict_check.py [-h] path [path ...]
 
 Checks new ELI sources for validity and common errors
 
+(if running on a mac you may need to `brew install libmagic`)
+
 """
 import io
 import json
