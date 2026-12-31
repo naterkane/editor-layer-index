@@ -8,17 +8,18 @@
             "required": true
         },
         "name": "Fairfax County Orthoimagery (2025)",
-        "url": "https://www.fairfaxcounty.gov/gisimagery/rest/services/AerialPhotography/2025AerialPhotographyCached/ImageServer/tile/{zoom}/{y}/{x}",
-        "min_zoom": 9,
-        "max_zoom": 23,
+        "url": "https://www.fairfaxcounty.gov/gisimagery/rest/services/AerialPhotography/2025AerialPhotography3inch/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}",
+        "max_zoom": 20,
         "license_url": "https://www.fairfaxcounty.gov/maps/disclaimer",
         "country_code": "US",
-        "type": "tms",
+        "type": "wms",
+        "available_projections": [
+            "EPSG:3857"
+        ],
         "start_date": "2025",
         "end_date": "2025",
-        "best": true,
         "description": "The 2025 orthoimagery for Fairfax County of the Commonwealth of Virginia",
-        "category": "photo",
+        "category": "historicphoto",
         "privacy_policy_url": "https://www.fairfaxcounty.gov/topics/copyright-privacy"
     },
     "geometry": {

@@ -11,7 +11,6 @@
         "url": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_1in/MapServer/tile/{zoom}/{y}/{x}",
         "max_zoom": 22,
         "license_url": "https://opendataphilly.org/organizations/city-of-philadelphia/",
-        "best": true,
         "country_code": "US",
         "type": "tms",
         "start_date": "2024",

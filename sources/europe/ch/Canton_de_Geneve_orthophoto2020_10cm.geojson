@@ -1,20 +1,21 @@
 {
     "type" : "Feature",
     "properties" : {
-       "license_url" : "https://ge.ch/sitg/media/sitg/files/documents/conditions_generales_dutilisation_des_donnees_et_produits_du_sitg_en_libre_acces_-_revision_09.2020.pdf",
-       "privacy_policy_url" : "https://ge.ch/sitg/conditions-utilisation",
+       "license_url" : "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
+       "privacy_policy_url" : "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
        "start_date" : "2020",
        "end_date" : "2020",
        "id" : "Geneve-orthophoto-2020",
        "url" : "https://raster.sitg.ge.ch/arcgis/rest/services/ORTHOPHOTOS_2020_EPSG3857/MapServer/tile/{zoom}/{y}/{x}",
        "attribution" : {
-          "required" : true,
-          "text" : "Système d'information du territoire à Genève (SITG)"
+           "required": true,
+           "text": "Système d'information du territoire à Genève (SITG)",
+           "url": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2020-03"
        },
        "type" : "tms",
        "best" : false,
        "category" : "historicphoto",
-       "name" : "Canton de Génève, Orthophoto 2020 (10cm) (SITG)",
+       "name" : "Canton de Genève, Orthophoto 2020 (10cm) (SITG)",
        "country_code" : "CH",
        "min_zoom" : 2
     },
@@ -818,4 +819,4 @@
        ]
     }
  }
- 
+

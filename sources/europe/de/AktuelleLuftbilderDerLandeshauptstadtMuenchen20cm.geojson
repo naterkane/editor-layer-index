@@ -7,17 +7,17 @@
         "type": "wms",
         "category": "photo",
         "url": "https://geoportal.muenchen.de/geoserver/gsm/luftbild/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=luftbild&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}",
-        "start_date": "2018-05-02",
-        "end_date": "2018-05-02",
+        "start_date": "2025-02",
+        "end_date": "2025-04",
         "country_code": "DE",
         "available_projections": [
+            "CRS:84",
+            "EPSG:3857",
+            "EPSG:4258",
             "EPSG:4326",
             "EPSG:25832",
-            "EPSG:4258",
-            "EPSG:32632",
-            "EPSG:3857",
             "EPSG:31468",
-            "CRS:84"
+            "EPSG:32632"
         ],
         "attribution": {
             "url": "https://www.muenchen.de/rathaus/Stadtverwaltung/Kommunalreferat/geodatenservice.html",

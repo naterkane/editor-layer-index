@@ -11,9 +11,7 @@
         "available_projections": [
             "EPSG:4026",
             "EPSG:4326",
-            "EPSG:3857",
-            "EPSG:900913",
-            "CRS:84"
+            "EPSG:3857"
         ],
         "icon": "https://geoportalinds.gov.md/geonetwork/images/logos/favicon.png",
         "permission_osm": "explicit",
@@ -21,7 +19,7 @@
         "end_date": "2017",
         "category": "map",
         "license_url": "https://geoportalinds.gov.md/geonetwork/srv/eng/catalog.search#/metadata/39159969-2561-4e1f-92fb-3944f550c046",
-        "privacy_policy_url": "https://www.legis.md/cautare/getResults?doc_id=143076",
+        "privacy_policy_url": "https://www.legis.md/cautare/getResults?doc_id=155899",
         "attribution": {
             "url": "https://geoportalinds.gov.md/geonetwork/srv/eng/catalog.search#/metadata/39159969-2561-4e1f-92fb-3944f550c046",
             "text": "© Agenţia Geodezie, Cartografie şi Cadastru / Geoportal INDS",

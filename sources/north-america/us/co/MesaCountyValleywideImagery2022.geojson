@@ -13,7 +13,6 @@
         "start_date": "2022",
         "end_date": "2022",
         "available_projections": [
-            "CRS:84",
             "EPSG:3742",
             "EPSG:3857",
             "EPSG:4326"
@@ -24,7 +23,7 @@
             "required": true
         },
         "icon": "https://gis.mesacounty.us/globalassets/images/county-logos/mesa-county-logo.png",
-        "category": "photo",
+        "category": "historicphoto",
         "min_zoom": 5
     },
     "geometry": {

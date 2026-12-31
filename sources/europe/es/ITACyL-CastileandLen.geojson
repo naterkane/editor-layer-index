@@ -8,6 +8,7 @@
             "required": true
         },
         "type": "wms",
+        "description": "Servicio Web de Mapas que permite la visualización de ortofoto de Castilla y León. Se ofrecen toda la serie de ortofotos elaboradas por la Junta de Castilla y León incluidas las realizadas para el el Plan Nacional de Ortofotografía Aérea (PNOA)",
         "available_projections": [
             "EPSG:3857",
             "EPSG:4326",
@@ -17,7 +18,7 @@
         "name": "ITACyL - Castilla y León",
         "country_code": "ES",
         "category": "photo",
-        "license_url": "https://wiki.openstreetmap.org/w/index.php?title=ES:Fuentes_de_datos_potenciales_de_Espa%C3%B1a/Servidores_WMS",
+        "license_url": "https://www.itacyl.es/agro-y-geo-tecnologia/descarga-datos-geograficos/fotografia-aerea",
         "privacy_policy_url": "https://datosabiertos.jcyl.es/web/es/licencia-igcylnc.html",
         "best": true
     },

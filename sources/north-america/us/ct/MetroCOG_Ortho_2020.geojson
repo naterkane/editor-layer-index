@@ -1,6 +1,7 @@
 {
     "type": "Feature",
     "properties": {
+        "privacy_policy_url": false,
         "id": "MetroCOG_Ortho_2020",
         "attribution": {
             "url": "https://ctmetro.org/gis-shared-services/",
@@ -17,7 +18,7 @@
         "start_date": "2020",
         "end_date": "2020",
         "description": "The 2020 orthoimagery for MetroCOG regions",
-        "category": "photo",
+        "category": "historicphoto",
         "valid-georeference": false
     },
     "geometry": {

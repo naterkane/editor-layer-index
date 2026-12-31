@@ -7,11 +7,11 @@
       "required": true
     },
     "name": "IECA - Callejero Digital de Andalucía Unificado",
-    "url": "https://www.callejerodeandalucia.es/servicios/cdau/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image/png&STYLES=&TRANSPARENT=true&LAYERS=CDAU_wms&TILED=false&WIDTH={width}&HEIGHT={height}&CRS={proj}&BBOX={bbox}&_=0",
+    "url": "https://www.callejerodeandalucia.es/servicios/cdau/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image/jpeg&STYLES=&TRANSPARENT=true&LAYERS=CDAU_wms&TILED=false&WIDTH={width}&HEIGHT={height}&CRS={proj}&BBOX={bbox}&_=0",
     "country_code": "ES",
     "type": "wms",
+    "description": "Web Map Service correspondiente a los ejes de vía y los portales del Callejero Digital de Andalucía Unificado. La fuente de información utilizada es el propio CDAU, producido por la Junta de Andalucía (Instituto de Estadística y Cartografía de Andalucía) en colaboración con las Diputaciones y Ayuntamientos andaluces y el Ministerio de Fomento (Cartociudad, Instituto Geográfico Nacional)",
     "available_projections": [
-      "CRS:84",
       "EPSG:3857",
       "EPSG:4258",
       "EPSG:4326",
@@ -23,10 +23,9 @@
       "EPSG:25831",
       "EPSG:32629",
       "EPSG:32630",
-      "EPSG:32631",
-      "EPSG:900913"
+      "EPSG:32631"
     ],
-    "license_url": "https://wiki.openstreetmap.org/w/index.php?title=ES:Fuentes_de_datos_potenciales_de_Espa%C3%B1a/Servidores_WMS",
+    "license_url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/callejero-digital-de-andalucia-unificado-cdau",
     "privacy_policy_url": "https://www.callejerodeandalucia.es/portal/aviso-legal",
     "category": "other"
   },
